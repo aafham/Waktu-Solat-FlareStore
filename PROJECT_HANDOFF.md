@@ -54,7 +54,7 @@ Audit source terkini; senarai ini ialah peta ringkas, bukan pengganti pemeriksaa
 
 - Bina pada macOS cloud melalui Expo EAS Build, profile unsigned-ipa dalam eas.json dan workflow .eas/build/unsigned-ios.yml.
 - Device sebenar sahaja: simulator false dan SDK iphoneos. Matikan signing dengan CODE_SIGNING_ALLOWED=NO, CODE_SIGNING_REQUIRED=NO dan CODE_SIGN_IDENTITY="".
-- ZIP mesti bermula dengan Payload/<NamaApp>.app/.... IPA unsigned tidak boleh mengandungi embedded.mobileprovision atau _CodeSignature/CodeResources.
+- ZIP mesti bermula dengan Payload/{NamaApp}.app/.... IPA unsigned tidak boleh mengandungi embedded.mobileprovision atau _CodeSignature/CodeResources.
 - Semak login dengan npx eas-cli@latest whoami. Jika perlu, guna npx eas-cli@latest login --browser dan biar pengguna mengesahkan sendiri.
 - Mulakan build hanya apabila pengguna meminta IPA dan perubahan app siap:
   ~~~sh
