@@ -1,0 +1,41 @@
+{
+  "name": "Waktu Solat",
+  "identifier": "com.aafham.waktusolat.source",
+  "subtitle": "Prayer times, Qibla and Hijri dates for Malaysia",
+  "description": "A lightweight source for Waktu Solat on iPhone.",
+  "iconURL": "https://raw.githubusercontent.com/aafham/Waktu-Solat-FlareStore/main/icon.png",
+  "tintColor": "#286A4E",
+  "apps": [
+    {
+      "name": "Waktu Solat",
+      "bundleIdentifier": "com.aafham.waktusolat",
+      "developerName": "Aafham",
+      "subtitle": "Malaysian prayer times and Qibla direction",
+      "localizedDescription": "Official JAKIM prayer times by zone, a live Qibla compass with a Kaaba marker, Hijri dates, and local prayer reminders. Waktu solat rasmi JAKIM mengikut zon, kompas kiblat dengan penanda Kaabah, tarikh Hijrah dan peringatan solat.",
+      "iconURL": "https://raw.githubusercontent.com/aafham/Waktu-Solat-FlareStore/main/icon.png",
+      "tintColor": "#286A4E",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-11-29",
+          "localizedDescription": "Improved the live Qibla compass, added a Kaaba direction marker and location detection, and refreshed the gold, ivory and green design.",
+          "downloadURL": "https://github.com/aafham/Waktu-Solat-FlareStore/releases/download/v1.0.1/Prayer-unsigned-v1.0.1.ipa",
+          "size": 13789802,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow WaktuSolat to access your location",
+          "NSLocationAlwaysUsageDescription": "Allow WaktuSolat to access your location",
+          "NSLocationWhenInUseUsageDescription": "Your location is used to find the correct prayer zone and guide you towards the Qibla.",
+          "NSMotionUsageDescription": "Allow WaktuSolat to detect your current motion activity"
+        }
+      }
+    }
+  ],
+  "news": []
+}
